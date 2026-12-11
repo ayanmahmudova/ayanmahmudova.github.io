@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Ayan Mahmudova</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="resume">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <header class="nav" id="nav"></header>
+
+  <main class="container">
+    <section>
+      <p class="eyebrow">Interactive resume</p>
+      <h1>Robot <em>Run</em></h1>
+      <p class="muted" style="margin-top:16px;max-width:640px">Drive my little robot to all six stations and answer a question at each one to unlock my resume. Watch out for the bugs!</p>
+    </section>
+    <section style="padding-top:0">
+      <div class="game">
+        <div class="hud"><span>⭐ <b id="score">0</b></span><span>Stations <b id="count">0/6</b></span><span>Energy <b id="lives">❤❤❤</b></span></div>
+        <div class="stage">
+          <canvas id="game" width="720" height="432" aria-label="Robot Run game board"></canvas>
+          <div class="overlay" id="overlay">
+            <h3 id="overlayTitle">Ready?</h3>
+            <p id="overlayText">Use the arrow keys, WASD or the buttons below.</p>
+            <button type="button" class="btn primary" id="play">Start game</button>
+          </div>
+        </div>
+        <p id="message" aria-live="polite"></p>
+        <div class="card" id="quiz" hidden><h3 id="question"></h3><div class="actions" id="answers"></div></div>
+        <div class="pad">
+          <button type="button" class="icon-btn" data-key="ArrowUp" aria-label="Up">▲</button>
+          <button type="button" class="icon-btn" data-key="ArrowLeft" aria-label="Left">◀</button>
+          <button type="button" class="icon-btn" data-key="ArrowDown" aria-label="Down">▼</button>
+          <button type="button" class="icon-btn" data-key="ArrowRight" aria-label="Right">▶</button>
+        </div>
+        <button type="button" class="btn" id="showAll">Skip the game and show my resume</button>
+      </div>
+    </section>
+    <section id="resume" hidden>
+      <h2>My resume</h2>
+      <div class="grid">
+        <article class="card" data-station="1" hidden><h3>School</h3><p class="muted">School No. 215. University entrance score: 644.</p></article>
+        <article class="card" data-station="2" hidden><h3>Education</h3><p class="muted">ADA University, Information Technology.</p><p class="muted">Languages: English (C1).</p></article>
+        <article class="card" data-station="3" hidden><h3>AI Engineering</h3><p class="muted">DIV Academy: Python, Excel, JavaScript and machine learning.</p><ul class="tags"><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>Matplotlib</li><li>Seaborn</li><li>Jupyter</li></ul></article>
+        <article class="card" data-station="4" hidden><h3>Data and databases</h3><p class="muted">Data analysis with Python and Excel; PostgreSQL and SQL.</p></article>
+        <article class="card" data-station="5" hidden><h3>Projects</h3><p class="muted">Led teams on logic gates, an Hour of AI session and a LEGO EV3 line follower.</p></article>
+        <article class="card" data-station="6" hidden><h3>Now learning</h3><p class="muted">Deep learning and neural networks.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+  <script src="js/main.js"></script>
+  <script src="js/resume.js"></script>
+</body>
+</html>
