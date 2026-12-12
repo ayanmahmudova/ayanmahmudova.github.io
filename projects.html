@@ -13,65 +13,112 @@
 
   <main class="container">
     <section>
-      <p class="eyebrow">My work</p>
-      <h1>Things I have <em>built</em></h1>
-      <p class="muted" style="max-width:640px;margin-top:18px">Three projects, three different ways of solving problems. For each one: the idea, my part in it and what I took away.</p>
+      <p class="eyebrow" data-i18n="pr_eyebrow">My work</p>
+      <h1 data-i18n="pr_title">Things I have <em>built</em></h1>
+      <p class="muted lede" data-i18n="pr_intro">Three projects, three different ways of solving problems. For each one: the idea, my part in it and what I took away.</p>
+      <p class="hint"><span data-i18n="pr_hint">Start with Project 1. Every project you open unlocks the next one.</span> <b id="prog">1/3</b></p>
     </section>
-    <section>
-      <p class="eyebrow">Project 1</p>
-      <h2>Logic Gates on a Breadboard</h2>
-      <div class="hero">
-        <div><p class="muted">Computers make decisions with tiny building blocks called logic gates. Our team, Team 2, built three of them by hand on a breadboard: NOT, AND and OR. All three worked as expected. We then went one step further and tried to build an XOR gate. It did not work out, but finding out why taught us a lot.</p><ul class="tags"><li>NOT</li><li>AND</li><li>OR</li><li>XOR</li><li>Breadboard</li><li>Teamwork</li></ul></div>
-        <a class="video" href="https://youtu.be/ZUbLoW-O3JI?si=YMI_zdfaiLzmfI8R" target="_blank" rel="noopener" aria-label="Watch the video: Logic gates built on a breadboard">
-          <img class="shot" src="images/project1.jpg" alt="Logic gates built on a breadboard">
-          <span>▶ Watch video</span>
-        </a>
-      </div>
-      <div class="grid" style="margin-top:28px">
-        <article class="card"><h3>What we built</h3><p>Working NOT, AND and OR gates, plus several attempts at an XOR gate that we debugged together.</p></article>
-        <article class="card"><h3>My part</h3><p>I led Team 2 and coordinated the team. I built the NOT gate and explained how it works in our video.</p></article>
-        <article class="card"><h3>Debugging XOR</h3><p>I took part in our XOR attempts, helping to find faults in the circuit and fix them. As team leader, I also solved problems that came up during the project.</p></article>
+
+    <section style="padding-top:0">
+      <div class="path" aria-hidden="true"><i id="fill"></i><b class="dot on">1</b><b class="dot">2</b><b class="dot">3</b></div>
+      <div class="lvls" id="lvls"><button type="button" class="lvl" data-open="1" aria-label="Project 1">
+          <span class="ribbon"><span class="c-ready" data-i18n="ps_start">Start here</span></span>
+          <img src="images/project1.jpg" alt="" loading="lazy">
+          <span class="ico">🔌</span>
+          <small class="eyebrow">Project 1</small>
+          <h3 data-i18n="p1t">Logic Gates on a Breadboard</h3>
+          <p class="muted" data-i18n="p1s">NOT, AND, OR and a stubborn XOR</p>
+          <span class="chip c-locked" data-i18n="ps_locked">🔒 Locked</span>
+          <span class="chip c-ready" data-i18n="ps_ready">✨ Tap to open</span>
+          <span class="chip c-done" data-i18n="ps_done">✓ Opened</span>
+        </button><button type="button" class="lvl" data-open="2" aria-label="Project 2">
+          <span class="ribbon"><span class="c-ready" data-i18n="ps_start">Start here</span></span>
+          <img src="images/hour-of-ai.jpeg" alt="" loading="lazy">
+          <span class="ico">🎮</span>
+          <small class="eyebrow">Project 2</small>
+          <h3 data-i18n="p2t">Hour of AI</h3>
+          <p class="muted" data-i18n="p2s">Coding with children in Baku</p>
+          <span class="chip c-locked" data-i18n="ps_locked">🔒 Locked</span>
+          <span class="chip c-ready" data-i18n="ps_ready">✨ Tap to open</span>
+          <span class="chip c-done" data-i18n="ps_done">✓ Opened</span>
+        </button><button type="button" class="lvl" data-open="3" aria-label="Project 3">
+          <span class="ribbon"><span class="c-ready" data-i18n="ps_start">Start here</span></span>
+          <img src="images/robotics.jpg" alt="" loading="lazy">
+          <span class="ico">🤖</span>
+          <small class="eyebrow">Project 3</small>
+          <h3 data-i18n="p3t">Smooth Line Following with LEGO EV3</h3>
+          <p class="muted" data-i18n="p3s">A robot that never loses the line</p>
+          <span class="chip c-locked" data-i18n="ps_locked">🔒 Locked</span>
+          <span class="chip c-ready" data-i18n="ps_ready">✨ Tap to open</span>
+          <span class="chip c-done" data-i18n="ps_done">✓ Opened</span>
+        </button>
       </div>
     </section>
-    <section>
-      <p class="eyebrow">Project 2</p>
-      <h2>Hour of AI</h2>
-      <div class="hero">
-        <div><p class="muted">For our Hour of AI project, we chose to contribute to the Azerbaijan Children&#39;s Public Union Reintegration Center in Bilajari, Binagadi District, Baku. We introduced the children there to coding through an interactive session built around a game.</p><ul class="tags"><li>Hour of AI</li><li>MakeCode Arcade</li><li>Community</li></ul></div>
-        <a class="video" href="https://youtu.be/yKE3ACr9y38?si=PBFxHhNaKizbN1K9" target="_blank" rel="noopener" aria-label="Watch the Hour of AI video on YouTube">
-          <img class="shot" src="images/hour-of-ai.jpeg" alt="Our team and the children with their Hour of AI certificates">
-          <span>▶ Watch video</span>
-        </a>
-      </div>
-      <div class="grid" style="margin-top:28px">
-        <article class="card"><h3>Why this community</h3><p>We wanted to support children who face difficult life circumstances and have limited access to education.</p></article>
-        <article class="card"><h3>Bug Arena</h3><p>We introduced them to Bug Arena, a coding game made in Microsoft MakeCode Arcade.</p></article>
-        <article class="card"><h3>The session</h3><p>We kept it interactive, with games and quizzes, so that the children could take part rather than only listen.</p></article>
-        <article class="card"><h3>My part</h3><p>I led the team and divided the tasks. I introduced ADA University to the children and explained the general idea of Bug Arena. I helped organize and coordinate the activities, and took an active part in running the games and quizzes.</p></article>
-      </div>
-    </section>
-    <section>
-      <p class="eyebrow">Project 3</p>
-      <h2>Smooth Line Following with LEGO EV3</h2>
-      <div class="hero">
+
+    <section class="pdetail" id="proj1" hidden>
+      <div class="pgrid">
         <div>
-          <p class="muted">Our goal was to program a LEGO EV3 robot to follow taped paths smoothly, without jerking or losing the line. The robot used a color sensor and a gyro sensor, and we wrote the program in MakeCode JavaScript.</p>
+          <p class="eyebrow">Project 1</p>
+          <h2 data-i18n="p1t">Logic Gates on a Breadboard</h2>
+          <p class="muted" data-i18n="p1d">Computers make decisions with tiny building blocks called logic gates. Our team, Team 2, built three of them by hand on a breadboard: NOT, AND and OR. All three worked as expected. We then went one step further and tried to build an XOR gate. It did not work out, but finding out why taught us a lot.</p>
+          <ul class="tags"><li>NOT</li><li>AND</li><li>OR</li><li>XOR</li><li>Breadboard</li><li>Teamwork</li></ul>
+        </div>
+        <a class="video" href="https://youtu.be/ZUbLoW-O3JI?si=YMI_zdfaiLzmfI8R" target="_blank" rel="noopener" aria-label="Watch the video">
+          <img class="shot" src="images/project1.jpg" alt="Logic gates built on a breadboard">
+          <span data-i18n="watch">▶ Watch video</span>
+        </a>
+      </div>
+      <div class="tabs" role="tablist"><button type="button" class="tab" role="tab" aria-selected="true" data-tab="0" data-i18n="p1b0">What we built</button><button type="button" class="tab" role="tab" aria-selected="false" data-tab="1" data-i18n="p1b1">My part</button><button type="button" class="tab" role="tab" aria-selected="false" data-tab="2" data-i18n="p1b2">Debugging XOR</button></div>
+      <div class="tabpanel" role="tabpanel" data-i18n="p1x0">Working NOT, AND and OR gates, plus several attempts at an XOR gate that we debugged together.</div><div class="tabpanel" role="tabpanel" hidden data-i18n="p1x1">I led Team 2 and coordinated the team. I built the NOT gate and explained how it works in our video.</div><div class="tabpanel" role="tabpanel" hidden data-i18n="p1x2">I took part in our XOR attempts, helping to find faults in the circuit and fix them. As team leader, I also solved problems that came up during the project.</div>
+      <div class="actions"><button type="button" class="btn primary" data-open="2" data-i18n="pn2">Next: Project 2 →</button></div>
+    </section>
+    <section class="pdetail" id="proj2" hidden>
+      <div class="pgrid">
+        <div>
+          <p class="eyebrow">Project 2</p>
+          <h2 data-i18n="p2t">Hour of AI</h2>
+          <p class="muted" data-i18n="p2d">For our Hour of AI project, we chose to contribute to the Azerbaijan Children's Public Union Reintegration Center in Bilajari, Binagadi District, Baku. We introduced the children there to coding through an interactive session built around a game.</p>
+          <ul class="tags"><li>Hour of AI</li><li>MakeCode Arcade</li><li>Community</li></ul>
+        </div>
+        <a class="video" href="https://youtu.be/yKE3ACr9y38?si=PBFxHhNaKizbN1K9" target="_blank" rel="noopener" aria-label="Watch the video">
+          <img class="shot" src="images/hour-of-ai.jpeg" alt="Our team and the children with their Hour of AI certificates">
+          <span data-i18n="watch">▶ Watch video</span>
+        </a>
+      </div>
+      <div class="tabs" role="tablist"><button type="button" class="tab" role="tab" aria-selected="true" data-tab="0" data-i18n="p2b0">Why this community</button><button type="button" class="tab" role="tab" aria-selected="false" data-tab="1" data-i18n="p2b1">Bug Arena</button><button type="button" class="tab" role="tab" aria-selected="false" data-tab="2" data-i18n="p2b2">The session</button><button type="button" class="tab" role="tab" aria-selected="false" data-tab="3" data-i18n="p2b3">My part</button></div>
+      <div class="tabpanel" role="tabpanel" data-i18n="p2x0">We wanted to support children who face difficult life circumstances and have limited access to education.</div><div class="tabpanel" role="tabpanel" hidden data-i18n="p2x1">We introduced them to Bug Arena, a coding game made in Microsoft MakeCode Arcade.</div><div class="tabpanel" role="tabpanel" hidden data-i18n="p2x2">We kept it interactive, with games and quizzes, so that the children could take part rather than only listen.</div><div class="tabpanel" role="tabpanel" hidden data-i18n="p2x3">I led the team and divided the tasks. I introduced ADA University to the children and explained the general idea of Bug Arena. I helped organize and coordinate the activities, and took an active part in running the games and quizzes.</div>
+      <div class="actions"><button type="button" class="btn primary" data-open="3" data-i18n="pn3">Next: Project 3 →</button></div>
+    </section>
+    <section class="pdetail" id="proj3" hidden>
+      <div class="pgrid">
+        <div>
+          <p class="eyebrow">Project 3</p>
+          <h2 data-i18n="p3t">Smooth Line Following with LEGO EV3</h2>
+          <p class="muted" data-i18n="p3d">Our goal was to program a LEGO EV3 robot to follow taped paths smoothly, without jerking or losing the line. The robot used a color sensor and a gyro sensor, and we wrote the program in MakeCode JavaScript.</p>
           <ul class="tags"><li>LEGO EV3</li><li>MakeCode JavaScript</li><li>Color sensor</li><li>Gyro sensor</li></ul>
         </div>
-        <a class="video" href="https://youtu.be/KFPruHo1As0?si=pR8z7ymeWDmJPSuH" target="_blank" rel="noopener" aria-label="Watch the video: LEGO EV3 robot with hearts on its screen">
+        <a class="video" href="https://youtu.be/KFPruHo1As0?si=pR8z7ymeWDmJPSuH" target="_blank" rel="noopener" aria-label="Watch the video">
           <img class="shot" src="images/robotics.jpg" alt="LEGO EV3 robot with hearts on its screen">
-          <span>▶ Watch video</span>
+          <span data-i18n="watch">▶ Watch video</span>
         </a>
       </div>
-      <div class="grid" style="margin-top:28px">
-        <article class="card"><h3>Two tracks</h3><p>We tested the robot on a simple rectangular loop and on a complex route with junctions, a thick patch of tape and short side stubs.</p></article>
-        <article class="card"><h3>My role</h3><p>I led and coordinated the team throughout the project. I wrote several parts of the code, for both the simple and the challenging sections of the path, identified technical problems and worked on solving them, and explained the smooth-movement part of the code.</p></article>
-        <article class="card"><h3>The result</h3><p>The robot completed both paths successfully.</p></article>
+      <div class="tabs" role="tablist"><button type="button" class="tab" role="tab" aria-selected="true" data-tab="0" data-i18n="p3b0">Two tracks</button><button type="button" class="tab" role="tab" aria-selected="false" data-tab="1" data-i18n="p3b1">My role</button><button type="button" class="tab" role="tab" aria-selected="false" data-tab="2" data-i18n="p3b2">The result</button></div>
+      <div class="tabpanel" role="tabpanel" data-i18n="p3x0">We tested the robot on a simple rectangular loop and on a complex route with junctions, a thick patch of tape and short side stubs.</div><div class="tabpanel" role="tabpanel" hidden data-i18n="p3x1">I led and coordinated the team throughout the project. I wrote several parts of the code, for both the simple and the challenging sections of the path, identified technical problems and worked on solving them, and explained the smooth-movement part of the code.</div><div class="tabpanel" role="tabpanel" hidden data-i18n="p3x2">The robot completed both paths successfully.</div>
+      <div class="actions"><a class="btn primary" href="resume.html" data-i18n="pn4">Play my resume →</a></div>
+    </section>
+
+    <section id="done" hidden>
+      <div class="band">
+        <h2 data-i18n="pd_t">You explored them all! 🎉</h2>
+        <p class="muted" data-i18n="pd_p">You opened all three projects. Now drive my robot and unlock my resume.</p>
+        <div class="actions"><a class="btn primary" href="resume.html" data-i18n="pd_b">Play Robot Run</a></div>
       </div>
     </section>
   </main>
 
   <footer class="footer" id="footer"></footer>
+  <script src="js/lang.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
 </body>
 </html>

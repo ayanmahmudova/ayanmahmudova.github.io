@@ -13,46 +13,57 @@
 
   <main class="container">
     <section>
-      <p class="eyebrow">Interactive resume</p>
-      <h1>Robot <em>Run</em></h1>
-      <p class="muted" style="margin-top:16px;max-width:640px">Drive my little robot to all six stations and answer a question at each one to unlock my resume. Watch out for the bugs!</p>
+      <p class="eyebrow" data-i18n="rs_eyebrow">Interactive resume</p>
+      <h1 data-i18n="rs_title">Galaxy <em>Run</em></h1>
+      <p class="muted lede" data-i18n="rs_intro">Fly my little rocket through the galaxy. Every planet is a chapter of my resume: stay close to one to land on it. Dodge the asteroids and collect stardust on the way.</p>
     </section>
+
     <section style="padding-top:0">
       <div class="game">
-        <div class="hud"><span>⭐ <b id="score">0</b></span><span>Stations <b id="count">0/6</b></span><span>Energy <b id="lives">❤❤❤</b></span></div>
+        <div class="hud">
+          <span>⭐ <small data-i18n="rs_score">Score</small> <b id="score">0</b></span>
+          <span>🪐 <small data-i18n="rs_planets">Planets</small> <b id="count">0/6</b></span>
+          <span>🛡 <small data-i18n="rs_shields">Shields</small> <b id="shield">3</b></span>
+          <span>✦ <small data-i18n="rs_dust">Stardust</small> <b id="dust">0</b></span>
+        </div>
         <div class="stage">
-          <canvas id="game" width="720" height="432" aria-label="Robot Run game board"></canvas>
+          <canvas id="game" width="720" height="480" aria-label="Galaxy Run game board"></canvas>
           <div class="overlay" id="overlay">
-            <h3 id="overlayTitle">Ready?</h3>
-            <p id="overlayText">Use the arrow keys, WASD or the buttons below.</p>
-            <button type="button" class="btn primary" id="play">Start game</button>
+            <h3 id="overlayTitle"></h3>
+            <p id="overlayText"></p>
+            <button type="button" class="btn primary" id="play"></button>
+          </div>
+          <div class="pbox" id="planet" hidden role="dialog" aria-live="polite">
+            <div class="pbox-in">
+              <div class="pico" id="pIcon"></div>
+              <p class="eyebrow" id="pEyebrow"></p>
+              <h3 id="pTitle"></h3>
+              <p class="muted" id="pText"></p>
+              <ul class="tags" id="pTags"></ul>
+              <button type="button" class="btn primary" id="pBtn"></button>
+            </div>
           </div>
         </div>
         <p id="message" aria-live="polite"></p>
-        <div class="card" id="quiz" hidden><h3 id="question"></h3><div class="actions" id="answers"></div></div>
-        <div class="pad">
+        <div class="pad" aria-label="Controls">
           <button type="button" class="icon-btn" data-key="ArrowUp" aria-label="Up">▲</button>
           <button type="button" class="icon-btn" data-key="ArrowLeft" aria-label="Left">◀</button>
           <button type="button" class="icon-btn" data-key="ArrowDown" aria-label="Down">▼</button>
           <button type="button" class="icon-btn" data-key="ArrowRight" aria-label="Right">▶</button>
         </div>
-        <button type="button" class="btn" id="showAll">Skip the game and show my resume</button>
+        <div class="logbox"><p class="eyebrow" data-i18n="rs_log">Mission log</p><ul class="log" id="log"></ul></div>
+        <button type="button" class="btn" id="showAll" data-i18n="rs_skip">Skip the game and show my resume</button>
       </div>
     </section>
+
     <section id="resume" hidden>
-      <h2>My resume</h2>
-      <div class="grid">
-        <article class="card" data-station="1" hidden><h3>School</h3><p class="muted">School No. 215. University entrance score: 644.</p></article>
-        <article class="card" data-station="2" hidden><h3>Education</h3><p class="muted">ADA University, Information Technology.</p><p class="muted">Languages: English (C1).</p></article>
-        <article class="card" data-station="3" hidden><h3>AI Engineering</h3><p class="muted">DIV Academy: Python, Excel, JavaScript and machine learning.</p><ul class="tags"><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>Matplotlib</li><li>Seaborn</li><li>Jupyter</li></ul></article>
-        <article class="card" data-station="4" hidden><h3>Data and databases</h3><p class="muted">Data analysis with Python and Excel; PostgreSQL and SQL.</p></article>
-        <article class="card" data-station="5" hidden><h3>Projects</h3><p class="muted">Led teams on logic gates, an Hour of AI session and a LEGO EV3 line follower.</p></article>
-        <article class="card" data-station="6" hidden><h3>Now learning</h3><p class="muted">Deep learning and neural networks.</p></article>
-      </div>
+      <h2 data-i18n="rs_resume">My resume</h2>
+      <div class="grid" id="cards"></div>
     </section>
   </main>
 
   <footer class="footer" id="footer"></footer>
+  <script src="js/lang.js"></script>
   <script src="js/main.js"></script>
   <script src="js/resume.js"></script>
 </body>
