@@ -194,7 +194,6 @@ function renderResume() {
   }));
 }
 
-// ---------- drawing ----------
 function draw(t) {
   g.fillStyle = "#0e0b1f"; g.fillRect(0, 0, W, H);
   g.fillStyle = "#f3efff";
